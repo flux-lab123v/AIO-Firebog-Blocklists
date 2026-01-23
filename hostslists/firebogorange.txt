@@ -1,6 +1,6 @@
 # 
 # Title: B+O+G Only
-# Last modified: 2026-01-22T14:40:55.153Z
+# Last modified: 2026-01-23T05:53:18.681Z
 # 
 # Converted with Python
 # 
@@ -2516,7 +2516,6 @@
 0.0.0.0 5173.pandasuite.io
 0.0.0.0 518ad.com
 0.0.0.0 518yi.com
-0.0.0.0 519332da.rtc.youme.im
 0.0.0.0 51a6bdf4.bregy.ag
 0.0.0.0 51coolpad.com
 0.0.0.0 51degrees.com
@@ -3349,8 +3348,6 @@
 0.0.0.0 9xu.com
 0.0.0.0 9yhd.com
 0.0.0.0 9zz.co.cc
-0.0.0.0 adsatt.abcnews.starwave.com
-0.0.0.0 adsatt.go.starwave.com
 0.0.0.0 a-ads.com
 0.0.0.0 a-affiliate.jp
 0.0.0.0 a-affiliate.net
@@ -15302,7 +15299,6 @@
 0.0.0.0 app-08.engage.jio.com
 0.0.0.0 app-09.engage.jio.com
 0.0.0.0 app-12.engage.jio.com
-0.0.0.0 app-3q9dw1glnm.marketingautomation.services
 0.0.0.0 app-ad.variflight.com
 0.0.0.0 app-adforce.jp
 0.0.0.0 app-analytics-cn.huami.com

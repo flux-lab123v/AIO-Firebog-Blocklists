@@ -1,7 +1,7 @@
 !
 ! Title: Tracking
 ! Version: Green
-! Last modified: 2026-01-22T15:44:59.130Z
+! Last modified: 2026-01-23T05:53:29.740Z
 !
 ! Compiled by @adguard/hostlist-compiler v1.0.39
 !
@@ -5057,6 +5057,7 @@
 ||analytics.disney.go.com^
 ||analytics.disneyinternational.com^
 ||analytics.disneyplus.com^
+||analytics.distributednews.com^
 ||analytics.dv.socure.io^
 ||analytics.dvidshub.net^
 ||analytics.edgekey.net^
@@ -56849,6 +56850,7 @@
 ||txyqik.jjshouse.fr^
 ||tybfxw.puma.com^
 ||tynt.com^
+||typepredict.com^
 ||typewebsite.com^
 ||typicalairplane.com^
 ||typicalteeth.com^
@@ -57715,6 +57717,7 @@
 ||utklhk.kojima.net^
 ||utm.semilab.hu^
 ||utm.shireburn.com^
+||utopiaband.net^
 ||utrack.hexun.com^
 ||utraff.com^
 ||uts.auction.co.kr^

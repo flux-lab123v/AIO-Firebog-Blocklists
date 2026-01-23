@@ -1,7 +1,7 @@
 # 
 # Title: Suspicious
 # Version: Blue
-# Last modified: 2026-01-22T14:41:02.520Z
+# Last modified: 2026-01-23T05:53:19.348Z
 # 
 # Converted with Python
 # 
@@ -2853,10 +2853,6 @@
 0.0.0.0 9cd76b4462bb.com
 0.0.0.0 9lbikwrikyedoavs8mjf.sapient.com
 0.0.0.0 9tk04.na1.hubspotlinks.com
-0.0.0.0 autodiscover.demandbase.com
-0.0.0.0 netmoncanaryrdfe.footprintdns.com
-0.0.0.0 qiwi.xyz
-0.0.0.0 vox-uat.sapient.com
 0.0.0.0 a-ads.com
 0.0.0.0 a-blog.eu
 0.0.0.0 a-elita.in.ua
@@ -5941,6 +5937,7 @@
 0.0.0.0 autodesk.evergage.com
 0.0.0.0 autodeskfeedback.azrn1.qualtrics.com
 0.0.0.0 autodiscount.info
+0.0.0.0 autodiscover.demandbase.com
 0.0.0.0 autodiscover.flashtalking.com
 0.0.0.0 autodiscover.zmags.com
 0.0.0.0 autofuct.ru
@@ -17510,6 +17507,7 @@
 0.0.0.0 liberland.fr
 0.0.0.0 liberty.gedads.com
 0.0.0.0 library.acquia.com
+0.0.0.0 library.roadring.info
 0.0.0.0 licasd.com
 0.0.0.0 liczniki.org
 0.0.0.0 lider82.ru
@@ -19491,6 +19489,7 @@
 0.0.0.0 netflixwatch.site
 0.0.0.0 nethit-free.nl
 0.0.0.0 nethouse.ru
+0.0.0.0 netmoncanaryrdfe.footprintdns.com
 0.0.0.0 netnatives.calltracks.com
 0.0.0.0 netshelter.adtrix.com
 0.0.0.0 netsponsors.com
@@ -21595,6 +21594,7 @@
 0.0.0.0 qfweb.aws.infutor.com
 0.0.0.0 qiniuv.clewm.net
 0.0.0.0 qip.magna.ru
+0.0.0.0 qiwi.xyz
 0.0.0.0 qoinex.top
 0.0.0.0 qoints.com
 0.0.0.0 qouv.fr
@@ -26600,6 +26600,7 @@
 0.0.0.0 vonzipper.btttag.com
 0.0.0.0 voordeel.ad.nl
 0.0.0.0 vormetric.mktoweb.com
+0.0.0.0 vox-uat.sapient.com
 0.0.0.0 vox.infutor.com
 0.0.0.0 vox.sapient.com
 0.0.0.0 vpdr.pl
@@ -27408,6 +27409,7 @@
 0.0.0.0 www.exe-file.de
 0.0.0.0 www.expoteam.net
 0.0.0.0 www.extremeterrain.com.ssopt.net
+0.0.0.0 www.exvaro.cfd
 0.0.0.0 www.ezlink.ca
 0.0.0.0 www.farnazinternational.com
 0.0.0.0 www.fast-adv.it

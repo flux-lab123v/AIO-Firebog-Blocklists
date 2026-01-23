@@ -1,7 +1,7 @@
 !
 ! Title: Suspicious
 ! Version: Blue
-! Last modified: 2026-01-22T14:41:02.520Z
+! Last modified: 2026-01-23T05:53:19.348Z
 !
 ! Compiled by @adguard/hostlist-compiler v1.0.39
 !
@@ -1389,13 +1389,13 @@
 ||377-ubr-759.mktoweb.com^
 ||378-async.olark.com^
 ||378-omf-030.mktoresp.com^
-||378739826r3D213091526si3Dx.vindicosuite.com^
-||378739826r3D291631026si3Dx.vindicosuite.com^
-||378739826r3D291642026si3Dx.vindicosuite.com^
-||378739826r3D360131326si3Dx.vindicosuite.com^
-||378739826r3D464923226si3Dx.vindicosuite.com^
-||378739826r3D719252426si3Dx.vindicosuite.com^
-||378739826r3D753790526si3Dx.vindicosuite.com^
+||378739826r3d213091526si3dx.vindicosuite.com^
+||378739826r3d291631026si3dx.vindicosuite.com^
+||378739826r3d291642026si3dx.vindicosuite.com^
+||378739826r3d360131326si3dx.vindicosuite.com^
+||378739826r3d464923226si3dx.vindicosuite.com^
+||378739826r3d719252426si3dx.vindicosuite.com^
+||378739826r3d753790526si3dx.vindicosuite.com^
 ||3787398r2130915six.vindicosuite.com^
 ||3787398r2916310six.vindicosuite.com^
 ||3787398r2916404six.vindicosuite.com^
@@ -2838,10 +2838,6 @@
 ||9cd76b4462bb.com^
 ||9lbikwrikyedoavs8mjf.sapient.com^
 ||9tk04.na1.hubspotlinks.com^
-||AutoDiscover.demandbase.com^
-||NetmonCanaryRdfe.footprintdns.com^
-||QIWI.xyz^
-||Vox-uat.sapient.com^
 ||a-ads.com^
 ||a-blog.eu^
 ||a-elita.in.ua^
@@ -17496,6 +17492,7 @@
 ||liberland.fr^
 ||liberty.gedads.com^
 ||library.acquia.com^
+||library.roadring.info^
 ||licasd.com^
 ||liczniki.org^
 ||lider82.ru^
@@ -19477,7 +19474,7 @@
 ||netflixwatch.site^
 ||nethit-free.nl^
 ||nethouse.ru^
-||netmonCanaryRdfe.footprintdns.com^
+||netmoncanaryrdfe.footprintdns.com^
 ||netnatives.calltracks.com^
 ||netshelter.adtrix.com^
 ||netsponsors.com^
@@ -21582,6 +21579,7 @@
 ||qfweb.aws.infutor.com^
 ||qiniuv.clewm.net^
 ||qip.magna.ru^
+||qiwi.xyz^
 ||qoinex.top^
 ||qoints.com^
 ||qouv.fr^
@@ -27396,6 +27394,7 @@
 ||www.exe-file.de^
 ||www.expoteam.net^
 ||www.extremeterrain.com.ssopt.net^
+||www.exvaro.cfd^
 ||www.ezlink.ca^
 ||www.farnazinternational.com^
 ||www.fast-adv.it^

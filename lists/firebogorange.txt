@@ -1,6 +1,6 @@
 !
 ! Title: B+O+G Only
-! Last modified: 2026-01-22T14:40:55.153Z
+! Last modified: 2026-01-23T05:53:18.681Z
 !
 ! Compiled by @adguard/hostlist-compiler v1.0.39
 !
@@ -2501,7 +2501,6 @@
 ||5173.pandasuite.io^
 ||518ad.com^
 ||518yi.com^
-||519332DA.rtc.youme.im^
 ||51a6bdf4.bregy.ag^
 ||51coolpad.com^
 ||51degrees.com^
@@ -3334,8 +3333,6 @@
 ||9xu.com^
 ||9yhd.com^
 ||9zz.co.cc^
-||Adsatt.ABCNews.starwave.com^
-||Adsatt.go.starwave.com^
 ||a-ads.com^
 ||a-affiliate.jp^
 ||a-affiliate.net^
@@ -15287,7 +15284,6 @@
 ||app-08.engage.jio.com^
 ||app-09.engage.jio.com^
 ||app-12.engage.jio.com^
-||app-3Q9DW1GLNM.marketingautomation.services^
 ||app-ad.variflight.com^
 ||app-adforce.jp^
 ||app-analytics-cn.huami.com^
