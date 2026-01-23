@@ -1,6 +1,6 @@
 !
 ! Title: B+O+G Only
-! Last modified: 2026-01-23T05:53:18.681Z
+! Last modified: 2026-01-23T16:06:16.783Z
 !
 ! Compiled by @adguard/hostlist-compiler v1.0.39
 !
@@ -408,6 +408,7 @@
 ||150-220-050-125.res.spectrum.com^
 ||150.6.87.194.dynamic.dol.ru^
 ||1503.net^
+||1503d44fc47201df9890b5ce15df8d29.serveo.net^
 ||150601.fc2rs.com^
 ||151.6.87.194.dynamic.dol.ru^
 ||15125f33dde.chefs-kitchen.co.uk^
@@ -987,6 +988,7 @@
 ||27gmail.com^
 ||28.6.87.194.dynamic.dol.ru^
 ||2819.linux2.testsider.dk^
+||285a5cf09611b4da10b0753a1b76ef8d.serveo.net^
 ||28836822.bcdashboards.com.br^
 ||28a2633c2b6.johncornell.com^
 ||28zz.co.cc^
@@ -2661,6 +2663,7 @@
 ||5dfd6cfe928.johncornell.com^
 ||5dimes.com^
 ||5e00.pandasuite.io^
+||5e17.playfabapi.com^
 ||5e72e9a783e.johncornell.com^
 ||5ea0417f90194.site123.me^
 ||5ee34f12aa3.johncornell.com^
@@ -2761,6 +2764,7 @@
 ||652028a47b540.site123.me^
 ||656115.selcdn.ru^
 ||65893ff.utsde.eu.org^
+||65c6.playfabapi.com^
 ||65d0c3ee.sibforms.com^
 ||65twenty.com^
 ||65v7uftj.obs.na-mexico-1.myhuaweicloud.com^
@@ -3195,6 +3199,7 @@
 ||925.lt^
 ||926103.selcdn.ru^
 ||9272a411ae5.chefs-kitchen.co.uk^
+||92ab.playfabapi.com^
 ||92f77b89a1b2df1b539ff2772282e19b.com^
 ||92mzi.com^
 ||93-138-176-222.adsl.net.t-com.hr^
@@ -3467,6 +3472,7 @@
 ||a.goember.com^
 ||a.gree.jp^
 ||a.gslb.aaplimg.com^
+||a.hcaptcha.com^
 ||a.hellonext.co^
 ||a.hellowork.com^
 ||a.heritage.org^
@@ -6447,6 +6453,7 @@
 ||adam-psychotherapie.de^
 ||adam.gslb.toastoven.net^
 ||adam4adam.com^
+||adamandeve.com^
 ||adamatic.co^
 ||adambuchen.com^
 ||adamrobles.com^
@@ -6708,6 +6715,7 @@
 ||adconion.com^
 ||adconnect.vn^
 ||adconscious.com^
+||adconsent.samsungrs.com^
 ||adcontent.compuserve.com^
 ||adcontent2.allaccess.com.ph^
 ||adcontext.pl^
@@ -9048,6 +9056,7 @@
 ||ads.reeds.com^
 ||ads.reembed.com^
 ||ads.regionalobala.si^
+||ads.register.com^
 ||ads.reklamatik.com^
 ||ads.remix.es^
 ||ads.renderspace.si^
@@ -11272,6 +11281,7 @@
 ||affiliate.geneticmatrix.com^
 ||affiliate.grasscity.com^
 ||affiliate.grin.co^
+||affiliate.heureka.cz^
 ||affiliate.heurekashopping.sk^
 ||affiliate.hooligapps.com^
 ||affiliate.hosteurope.de^
@@ -12096,6 +12106,7 @@
 ||alexametrics.com^
 ||alexandermcqueenscarf.us^
 ||alexanderromanovsky.com^
+||alexandria.marfeelcdn.com^
 ||alexatracker.com^
 ||alexfj.elten-store.de^
 ||alexi.in^
@@ -13986,6 +13997,7 @@
 ||analytics.sunscaperesorts.com^
 ||analytics.superology.pro^
 ||analytics.superstructure.ai^
+||analytics.support.supercell.com^
 ||analytics.sve.cc^
 ||analytics.svt.se^
 ||analytics.swiggy.com^
@@ -14993,6 +15005,7 @@
 ||api.getcandid.com^
 ||api.getlevelten.com^
 ||api.getvero.com^
+||api.glb.samsung-gamelauncher.com^
 ||api.globalpay365.com^
 ||api.globalphone.hismarttv.com^
 ||api.growthbeat.com^
@@ -17617,6 +17630,7 @@
 ||b317.com^
 ||b32263.kanuassociates.com^
 ||b32795.bkktothemoon.com^
+||b343.playfabapi.com^
 ||b35286.kisspark.info^
 ||b35536.24houcryptowatcher.com^
 ||b35830.kisspark.info^
@@ -22592,6 +22606,7 @@
 ||caperedlevi.com^
 ||capestarinternational.com^
 ||capi.octopus.energy^
+||capi.samsungcloud.com^
 ||capi.squareup.com^
 ||capinfoproreport.batiactu.com^
 ||capital-fr.capital.fr^
@@ -23541,6 +23556,7 @@
 ||cdn18383040.ahacdn.me^
 ||cdn18685953.ahacdn.me^
 ||cdn19641441.ahacdn.me^
+||cdn1b.adspace.porntube.com^
 ||cdn2.cache.vn^
 ||cdn2.gamecenter.run.cdn.dnsv1.com^
 ||cdn2.lfg.com^
@@ -24116,6 +24132,7 @@
 ||chats2023.online^
 ||chatsaik.com^
 ||chatserver15.comm100.io^
+||chaturbate.com^
 ||chaturbatecom.com^
 ||chaturullu.in^
 ||chatwhole.com^
@@ -26177,6 +26194,7 @@
 ||collector.colourxh.site^
 ||collector.dmp.cnna.io^
 ||collector.dnalworld.pics^
+||collector.doordash.com^
 ||collector.ewleworld.rest^
 ||collector.faphouse.tv^
 ||collector.faphouse2.com^
@@ -29298,6 +29316,7 @@
 ||d7777.kanuassociates.com^
 ||d78201.flymetothevenus.com^
 ||d78507.eliteoftokens.com^
+||d7dc.playfabapi.com^
 ||d82415.kisspark.info^
 ||d82950.covidvcfund.com^
 ||d84074.24houcryptowatcher.com^
@@ -30096,6 +30115,7 @@
 ||datacygnal.io^
 ||datado.me^
 ||datadog-service.mvfglobal.com^
+||datadoghq.com^
 ||datadome.maisonsdumonde.com^
 ||datadrivenpromotion.com^
 ||dataentryworkfromhomejobs.com^
@@ -35699,6 +35719,7 @@
 ||et.sncf.com^
 ||et.sparklight.com^
 ||et.swatch.com^
+||et.tidal.com^
 ||et1.etr.im^
 ||et1.eulerian.ca^
 ||et1.eulerian.eu^
@@ -39421,6 +39442,7 @@
 ||futurepay.globway.eu^
 ||futuresee.today^
 ||futureshop.ca^
+||futuresite.register.com^
 ||futuresource.com^
 ||futuristicapparatus.com^
 ||futuristicfairies.com^
@@ -42343,6 +42365,7 @@
 ||go.indo.innovatedating.com^
 ||go.industrial-ia.com^
 ||go.infinitumelectric.com^
+||go.info.doordash.com^
 ||go.info.neogenomics.com^
 ||go.infopulse.com^
 ||go.infor.com^
@@ -49066,6 +49089,7 @@
 ||info.cohenandsteers.com^
 ||info.cois.org^
 ||info.coloradomtn.edu^
+||info.com^
 ||info.commercial.keurig.com^
 ||info.compasslearning.com^
 ||info.competiscan.com^
@@ -50562,6 +50586,7 @@
 ||iplis.ru^
 ||iplist.cc^
 ||iplocate.io^
+||iplocationtools.com^
 ||iplogger.cn^
 ||iplogger.co^
 ||iplogger.com^
@@ -58355,6 +58380,7 @@
 ||marcsmookler.com^
 ||maregfo-com.preview-domain.com^
 ||marekporwol.pl^
+||marfeelrev.com^
 ||margaretanddavid.com^
 ||marginelite.com^
 ||marhion.sites.uol.com.br^
@@ -60286,6 +60312,7 @@
 ||mediavine.com^
 ||mediawallahscript.com^
 ||mediawayss.com^
+||mediaweaver.jp^
 ||mediax.angloinfo.com^
 ||mediaxchange.co^
 ||mediaxds.fuse-ad.com^
@@ -77149,6 +77176,7 @@
 ||my.gaius.app^
 ||my.homesteadfinancial.com^
 ||my.iheart.com^
+||my.incapsula.com^
 ||my.internationalsos.com^
 ||my.juno.com^
 ||my.klasresearch.com^
@@ -80192,6 +80220,7 @@
 ||oascentral.recyclebank.com^
 ||oascentral.red7media.com^
 ||oascentral.redherring.com^
+||oascentral.register.com^
 ||oascentral.riverfronttimes.com^
 ||oascentral.salemweb.net^
 ||oascentral.sciam.com^
@@ -81934,6 +81963,7 @@
 ||onetouch8.info^
 ||onetpoczta.dcms.site^
 ||onetpocztaa.dcms.site^
+||onetrust.com^
 ||onetrust.techservices.illinois.edu^
 ||oneupweb.com^
 ||oneutronics.com^
@@ -86651,6 +86681,7 @@
 ||phl5.hallocanarischeeilanden.com^
 ||phloxsub73ulata.com^
 ||phluant.com^
+||phncdn.com^
 ||phobia.net^
 ||phoenix-content.cresa.com^
 ||phoenix-widget.com^
@@ -87924,6 +87955,7 @@
 ||poczta.dcms.site^
 ||poczta.eduelo.fr^
 ||poczta.happ.social^
+||poczta.hopp.to^
 ||poczta.wp-pl-potwierdz-dostep.site^
 ||pocztaadministratorsupport.on.drv.tw^
 ||pocztainteria0.godaddysites.com^
@@ -93027,6 +93059,7 @@
 ||report-oversea.agora.io^
 ||report-oversea2.agora.io^
 ||report-ps.meettech.net^
+||report-uri.io^
 ||report-uri.mmcdn.com^
 ||report.23video.com^
 ||report.51credit.com^
@@ -96482,6 +96515,7 @@
 ||searchthatonline.com^
 ||searchtheconverter.com^
 ||searchtheweb.io^
+||searchtheweb.register.com^
 ||searchthis.com^
 ||searchtips.wiki^
 ||searchtmpn.com^
@@ -98759,6 +98793,7 @@
 ||siteprotects.net^
 ||sitescout.com^
 ||sitescripts.mobile.conduit-services.com^
+||sitesell.com^
 ||sitesite.cn^
 ||sitesled.com^
 ||sitesmagiques.com^
@@ -103749,6 +103784,7 @@
 ||statefarmz.us^
 ||stateofyo.football.cbssports.com^
 ||statful.com^
+||stathat.com^
 ||static-47-181-159-172.lsan.ca.frontiernet.net^
 ||static-addtoany-com.cdn.ampproject.org^
 ||static-alias-1.360buyimg.com^
@@ -106353,6 +106389,7 @@
 ||systernet.com.de^
 ||systweak.com^
 ||sytuzk.nissanvimontlaval.com^
+||syvigobo.hopp.to^
 ||syyycc.com^
 ||sz-fbl.baseball.cbssports.com^
 ||sz-loc.wshareit.com^
@@ -109047,6 +109084,7 @@
 ||tkmim.org^
 ||tkmtacademy.com^
 ||tkmun.goodevas.com^
+||tkn.porntube.com^
 ||tkportal.aotter.net^
 ||tkrconnector.com^
 ||tkrecorder.aotter.net^
@@ -114787,6 +114825,7 @@
 ||versonwireless.com^
 ||verston-website.preview-domain.com^
 ||vertadnet.com^
+||vertamedia.com^
 ||verti-search.com^
 ||verticalmass.com^
 ||verticalresponse.com^
@@ -117654,6 +117693,7 @@
 ||williamhill.es^
 ||willimac.baseball.cbssports.com^
 ||williwawadventures.com^
+||willyoupressthebutton.com^
 ||willyousurvive.com^
 ||willypark2011.baseball.cbssports.com^
 ||wilslide.com^
@@ -121210,6 +121250,7 @@
 ||xfztgxt.com^
 ||xgogi.com^
 ||xhamser.com^
+||xhamster.com^
 ||xhamstercams.com^
 ||xhamsterx.com^
 ||xhcdn.com^
@@ -122146,6 +122187,7 @@
 ||youorderstatus.com^
 ||youpdfsearch.com^
 ||youplay.se^
+||youporn.com^
 ||youporn.sexy^
 ||youporngay.com^
 ||youpornmate.com^

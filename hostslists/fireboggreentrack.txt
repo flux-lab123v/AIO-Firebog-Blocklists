@@ -1,7 +1,7 @@
 # 
 # Title: Tracking
 # Version: Green
-# Last modified: 2026-01-23T05:53:29.740Z
+# Last modified: 2026-01-23T16:06:27.929Z
 # 
 # Converted with Python
 # 
@@ -12221,6 +12221,7 @@
 0.0.0.0 data.emails.ringcentral.com
 0.0.0.0 data.emails.tesco.com
 0.0.0.0 data.emails.vidacaixa.es
+0.0.0.0 data.emb-api.com
 0.0.0.0 data.embeddables.com
 0.0.0.0 data.emdev.officedepot.com
 0.0.0.0 data.emea.coca-cola.com
@@ -32530,6 +32531,7 @@
 0.0.0.0 mlqzau.koffer.com
 0.0.0.0 mluszz.eyelashgarage.jp
 0.0.0.0 mlweb.dmlab.hu
+0.0.0.0 mlytics.com
 0.0.0.0 mm-api.agency
 0.0.0.0 mm.eulerian.com
 0.0.0.0 mm.eulerian.eu
