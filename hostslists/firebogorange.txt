@@ -1,6 +1,6 @@
 # 
 # Title: B+O+G Only
-# Last modified: 2026-01-24T03:56:21.490Z
+# Last modified: 2026-01-24T15:31:02.311Z
 # 
 # Converted with Python
 # 
@@ -423,7 +423,6 @@
 0.0.0.0 150-220-050-125.res.spectrum.com
 0.0.0.0 150.6.87.194.dynamic.dol.ru
 0.0.0.0 1503.net
-0.0.0.0 1503d44fc47201df9890b5ce15df8d29.serveo.net
 0.0.0.0 150601.fc2rs.com
 0.0.0.0 151.6.87.194.dynamic.dol.ru
 0.0.0.0 15125f33dde.chefs-kitchen.co.uk
@@ -1003,7 +1002,6 @@
 0.0.0.0 27gmail.com
 0.0.0.0 28.6.87.194.dynamic.dol.ru
 0.0.0.0 2819.linux2.testsider.dk
-0.0.0.0 285a5cf09611b4da10b0753a1b76ef8d.serveo.net
 0.0.0.0 28836822.bcdashboards.com.br
 0.0.0.0 28a2633c2b6.johncornell.com
 0.0.0.0 28zz.co.cc
@@ -2678,7 +2676,6 @@
 0.0.0.0 5dfd6cfe928.johncornell.com
 0.0.0.0 5dimes.com
 0.0.0.0 5e00.pandasuite.io
-0.0.0.0 5e17.playfabapi.com
 0.0.0.0 5e72e9a783e.johncornell.com
 0.0.0.0 5ea0417f90194.site123.me
 0.0.0.0 5ee34f12aa3.johncornell.com
@@ -2779,7 +2776,6 @@
 0.0.0.0 652028a47b540.site123.me
 0.0.0.0 656115.selcdn.ru
 0.0.0.0 65893ff.utsde.eu.org
-0.0.0.0 65c6.playfabapi.com
 0.0.0.0 65d0c3ee.sibforms.com
 0.0.0.0 65twenty.com
 0.0.0.0 65v7uftj.obs.na-mexico-1.myhuaweicloud.com
@@ -3214,7 +3210,6 @@
 0.0.0.0 925.lt
 0.0.0.0 926103.selcdn.ru
 0.0.0.0 9272a411ae5.chefs-kitchen.co.uk
-0.0.0.0 92ab.playfabapi.com
 0.0.0.0 92f77b89a1b2df1b539ff2772282e19b.com
 0.0.0.0 92mzi.com
 0.0.0.0 93-138-176-222.adsl.net.t-com.hr
@@ -3487,7 +3482,6 @@
 0.0.0.0 a.goember.com
 0.0.0.0 a.gree.jp
 0.0.0.0 a.gslb.aaplimg.com
-0.0.0.0 a.hcaptcha.com
 0.0.0.0 a.hellonext.co
 0.0.0.0 a.hellowork.com
 0.0.0.0 a.heritage.org
@@ -6730,7 +6724,6 @@
 0.0.0.0 adconion.com
 0.0.0.0 adconnect.vn
 0.0.0.0 adconscious.com
-0.0.0.0 adconsent.samsungrs.com
 0.0.0.0 adcontent.compuserve.com
 0.0.0.0 adcontent2.allaccess.com.ph
 0.0.0.0 adcontext.pl
@@ -9072,7 +9065,6 @@
 0.0.0.0 ads.reeds.com
 0.0.0.0 ads.reembed.com
 0.0.0.0 ads.regionalobala.si
-0.0.0.0 ads.register.com
 0.0.0.0 ads.reklamatik.com
 0.0.0.0 ads.remix.es
 0.0.0.0 ads.renderspace.si
@@ -11297,7 +11289,6 @@
 0.0.0.0 affiliate.geneticmatrix.com
 0.0.0.0 affiliate.grasscity.com
 0.0.0.0 affiliate.grin.co
-0.0.0.0 affiliate.heureka.cz
 0.0.0.0 affiliate.heurekashopping.sk
 0.0.0.0 affiliate.hooligapps.com
 0.0.0.0 affiliate.hosteurope.de
@@ -12122,7 +12113,6 @@
 0.0.0.0 alexametrics.com
 0.0.0.0 alexandermcqueenscarf.us
 0.0.0.0 alexanderromanovsky.com
-0.0.0.0 alexandria.marfeelcdn.com
 0.0.0.0 alexatracker.com
 0.0.0.0 alexfj.elten-store.de
 0.0.0.0 alexi.in
@@ -14016,7 +14006,6 @@
 0.0.0.0 analytics.sunscaperesorts.com
 0.0.0.0 analytics.superology.pro
 0.0.0.0 analytics.superstructure.ai
-0.0.0.0 analytics.support.supercell.com
 0.0.0.0 analytics.sve.cc
 0.0.0.0 analytics.svt.se
 0.0.0.0 analytics.swiggy.com
@@ -15024,7 +15013,6 @@
 0.0.0.0 api.getcandid.com
 0.0.0.0 api.getlevelten.com
 0.0.0.0 api.getvero.com
-0.0.0.0 api.glb.samsung-gamelauncher.com
 0.0.0.0 api.globalpay365.com
 0.0.0.0 api.globalphone.hismarttv.com
 0.0.0.0 api.growthbeat.com
@@ -17649,7 +17637,6 @@
 0.0.0.0 b317.com
 0.0.0.0 b32263.kanuassociates.com
 0.0.0.0 b32795.bkktothemoon.com
-0.0.0.0 b343.playfabapi.com
 0.0.0.0 b35286.kisspark.info
 0.0.0.0 b35536.24houcryptowatcher.com
 0.0.0.0 b35830.kisspark.info
@@ -22626,7 +22613,6 @@
 0.0.0.0 caperedlevi.com
 0.0.0.0 capestarinternational.com
 0.0.0.0 capi.octopus.energy
-0.0.0.0 capi.samsungcloud.com
 0.0.0.0 capi.squareup.com
 0.0.0.0 capinfoproreport.batiactu.com
 0.0.0.0 capital-fr.capital.fr
@@ -29338,7 +29324,6 @@
 0.0.0.0 d7777.kanuassociates.com
 0.0.0.0 d78201.flymetothevenus.com
 0.0.0.0 d78507.eliteoftokens.com
-0.0.0.0 d7dc.playfabapi.com
 0.0.0.0 d82415.kisspark.info
 0.0.0.0 d82950.covidvcfund.com
 0.0.0.0 d84074.24houcryptowatcher.com
@@ -30138,7 +30123,6 @@
 0.0.0.0 datacygnal.io
 0.0.0.0 datado.me
 0.0.0.0 datadog-service.mvfglobal.com
-0.0.0.0 datadoghq.com
 0.0.0.0 datadome.maisonsdumonde.com
 0.0.0.0 datadome.patreon.com
 0.0.0.0 datadrivenpromotion.com
@@ -35752,7 +35736,6 @@
 0.0.0.0 et.sncf.com
 0.0.0.0 et.sparklight.com
 0.0.0.0 et.swatch.com
-0.0.0.0 et.tidal.com
 0.0.0.0 et1.etr.im
 0.0.0.0 et1.eulerian.ca
 0.0.0.0 et1.eulerian.eu
@@ -39476,7 +39459,6 @@
 0.0.0.0 futurepay.globway.eu
 0.0.0.0 futuresee.today
 0.0.0.0 futureshop.ca
-0.0.0.0 futuresite.register.com
 0.0.0.0 futuresource.com
 0.0.0.0 futuristicapparatus.com
 0.0.0.0 futuristicfairies.com
@@ -49124,7 +49106,6 @@
 0.0.0.0 info.cohenandsteers.com
 0.0.0.0 info.cois.org
 0.0.0.0 info.coloradomtn.edu
-0.0.0.0 info.com
 0.0.0.0 info.commercial.keurig.com
 0.0.0.0 info.compasslearning.com
 0.0.0.0 info.competiscan.com
@@ -50621,7 +50602,6 @@
 0.0.0.0 iplis.ru
 0.0.0.0 iplist.cc
 0.0.0.0 iplocate.io
-0.0.0.0 iplocationtools.com
 0.0.0.0 iplogger.cn
 0.0.0.0 iplogger.co
 0.0.0.0 iplogger.com
@@ -58415,7 +58395,6 @@
 0.0.0.0 marcsmookler.com
 0.0.0.0 maregfo-com.preview-domain.com
 0.0.0.0 marekporwol.pl
-0.0.0.0 marfeelrev.com
 0.0.0.0 margaretanddavid.com
 0.0.0.0 marginelite.com
 0.0.0.0 marhion.sites.uol.com.br
@@ -60348,7 +60327,6 @@
 0.0.0.0 mediavine.com
 0.0.0.0 mediawallahscript.com
 0.0.0.0 mediawayss.com
-0.0.0.0 mediaweaver.jp
 0.0.0.0 mediax.angloinfo.com
 0.0.0.0 mediaxchange.co
 0.0.0.0 mediaxds.fuse-ad.com
@@ -77213,7 +77191,6 @@
 0.0.0.0 my.gaius.app
 0.0.0.0 my.homesteadfinancial.com
 0.0.0.0 my.iheart.com
-0.0.0.0 my.incapsula.com
 0.0.0.0 my.internationalsos.com
 0.0.0.0 my.juno.com
 0.0.0.0 my.klasresearch.com
@@ -80257,7 +80234,6 @@
 0.0.0.0 oascentral.recyclebank.com
 0.0.0.0 oascentral.red7media.com
 0.0.0.0 oascentral.redherring.com
-0.0.0.0 oascentral.register.com
 0.0.0.0 oascentral.riverfronttimes.com
 0.0.0.0 oascentral.salemweb.net
 0.0.0.0 oascentral.sciam.com
@@ -82000,7 +81976,6 @@
 0.0.0.0 onetouch8.info
 0.0.0.0 onetpoczta.dcms.site
 0.0.0.0 onetpocztaa.dcms.site
-0.0.0.0 onetrust.com
 0.0.0.0 onetrust.techservices.illinois.edu
 0.0.0.0 oneupweb.com
 0.0.0.0 oneutronics.com
@@ -86718,7 +86693,6 @@
 0.0.0.0 phl5.hallocanarischeeilanden.com
 0.0.0.0 phloxsub73ulata.com
 0.0.0.0 phluant.com
-0.0.0.0 phncdn.com
 0.0.0.0 phobia.net
 0.0.0.0 phoenix-content.cresa.com
 0.0.0.0 phoenix-widget.com
@@ -87994,7 +87968,6 @@
 0.0.0.0 poczta.dcms.site
 0.0.0.0 poczta.eduelo.fr
 0.0.0.0 poczta.happ.social
-0.0.0.0 poczta.hopp.to
 0.0.0.0 poczta.wp-pl-potwierdz-dostep.site
 0.0.0.0 pocztaadministratorsupport.on.drv.tw
 0.0.0.0 pocztainteria0.godaddysites.com
@@ -93101,7 +93074,6 @@
 0.0.0.0 report-oversea.agora.io
 0.0.0.0 report-oversea2.agora.io
 0.0.0.0 report-ps.meettech.net
-0.0.0.0 report-uri.io
 0.0.0.0 report-uri.mmcdn.com
 0.0.0.0 report.23video.com
 0.0.0.0 report.51credit.com
@@ -96557,7 +96529,6 @@
 0.0.0.0 searchthatonline.com
 0.0.0.0 searchtheconverter.com
 0.0.0.0 searchtheweb.io
-0.0.0.0 searchtheweb.register.com
 0.0.0.0 searchthis.com
 0.0.0.0 searchtips.wiki
 0.0.0.0 searchtmpn.com
@@ -98835,7 +98806,6 @@
 0.0.0.0 siteprotects.net
 0.0.0.0 sitescout.com
 0.0.0.0 sitescripts.mobile.conduit-services.com
-0.0.0.0 sitesell.com
 0.0.0.0 sitesite.cn
 0.0.0.0 sitesled.com
 0.0.0.0 sitesmagiques.com
@@ -101336,6 +101306,7 @@
 0.0.0.0 smetrics.virusbuster.jp
 0.0.0.0 smetrics.visiondirect.co.uk
 0.0.0.0 smetrics.visitsingapore.com.cn
+0.0.0.0 smetrics.visitsingapore.com
 0.0.0.0 smetrics.vitamix.com
 0.0.0.0 smetrics.vodafone.al
 0.0.0.0 smetrics.vodafone.co.uk
@@ -103830,7 +103801,6 @@
 0.0.0.0 statefarmz.us
 0.0.0.0 stateofyo.football.cbssports.com
 0.0.0.0 statful.com
-0.0.0.0 stathat.com
 0.0.0.0 static-47-181-159-172.lsan.ca.frontiernet.net
 0.0.0.0 static-addtoany-com.cdn.ampproject.org
 0.0.0.0 static-alias-1.360buyimg.com
@@ -106436,7 +106406,6 @@
 0.0.0.0 systernet.com.de
 0.0.0.0 systweak.com
 0.0.0.0 sytuzk.nissanvimontlaval.com
-0.0.0.0 syvigobo.hopp.to
 0.0.0.0 syyycc.com
 0.0.0.0 sz-fbl.baseball.cbssports.com
 0.0.0.0 sz-loc.wshareit.com
@@ -107341,6 +107310,7 @@
 0.0.0.0 target.totalwine.com
 0.0.0.0 target.ukr.net
 0.0.0.0 target.veeam.com
+0.0.0.0 target.visitsingapore.com
 0.0.0.0 target.vwfs.co.uk
 0.0.0.0 target.vwfs.com
 0.0.0.0 target.vwfs.cz
@@ -114878,7 +114848,6 @@
 0.0.0.0 versonwireless.com
 0.0.0.0 verston-website.preview-domain.com
 0.0.0.0 vertadnet.com
-0.0.0.0 vertamedia.com
 0.0.0.0 verti-search.com
 0.0.0.0 verticalmass.com
 0.0.0.0 verticalresponse.com
@@ -117746,7 +117715,6 @@
 0.0.0.0 williamhill.es
 0.0.0.0 willimac.baseball.cbssports.com
 0.0.0.0 williwawadventures.com
-0.0.0.0 willyoupressthebutton.com
 0.0.0.0 willyousurvive.com
 0.0.0.0 willypark2011.baseball.cbssports.com
 0.0.0.0 wilslide.com
@@ -121304,7 +121272,6 @@
 0.0.0.0 xfztgxt.com
 0.0.0.0 xgogi.com
 0.0.0.0 xhamser.com
-0.0.0.0 xhamster.com
 0.0.0.0 xhamstercams.com
 0.0.0.0 xhamsterx.com
 0.0.0.0 xhcdn.com
