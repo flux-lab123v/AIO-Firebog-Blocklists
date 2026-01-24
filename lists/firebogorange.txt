@@ -1,6 +1,6 @@
 !
 ! Title: B+O+G Only
-! Last modified: 2026-01-23T16:06:16.783Z
+! Last modified: 2026-01-24T03:56:21.490Z
 !
 ! Compiled by @adguard/hostlist-compiler v1.0.39
 !
@@ -8768,6 +8768,7 @@
 ||ads.mininova.org^
 ||ads.mircx.com^
 ||ads.mixbg.net^
+||ads.mixcloud.com^
 ||ads.mjoelkbar.net^
 ||ads.mkd.mk^
 ||ads.mladipodjetnik.si^
@@ -12887,6 +12888,7 @@
 ||analytics-api.fourkites.com^
 ||analytics-api.fresha.com^
 ||analytics-api.gem.com^
+||analytics-api.gettr.com^
 ||analytics-api.gooddog.com^
 ||analytics-api.guildeducation.com^
 ||analytics-api.home-assistant.io^
@@ -13328,6 +13330,7 @@
 ||analytics.deutscher-apotheker-verlag.de^
 ||analytics.dev.htmedia.in^
 ||analytics.dev.popdust.com^
+||analytics.developer.riotgames.com^
 ||analytics.devicebits.com^
 ||analytics.digital-metric.net^
 ||analytics.digitaldrang.de^
@@ -13593,6 +13596,7 @@
 ||analytics.languagetoolplus.com^
 ||analytics.laregione.ch^
 ||analytics.lasegunda.ecn.cl^
+||analytics.lbry.com^
 ||analytics.learnondemandsystems.com^
 ||analytics.leavemanager.com^
 ||analytics.ledevoir.com^
@@ -21544,6 +21548,7 @@
 ||bugiplaysec.com^
 ||bugleczmoidgxo.com^
 ||buglife.com^
+||bugly.cros.wr.pvp.net^
 ||bugly.weplayer.cc^
 ||bugmenot.org^
 ||bugreplay.com^
@@ -28224,6 +28229,7 @@
 ||crash-reporting.yy.com^
 ||crash-reports.neverware.com^
 ||crash.data.v2.mgtv.com^
+||crash.xiaohongshu.com^
 ||crashes.mo.wps.cn^
 ||crasheye.cn^
 ||crashlogs.woniu.com^
@@ -28430,6 +28436,7 @@
 ||crm-cdn.peek-cloppenburg.com^
 ||crm-eve.b2b.alibaba-inc.com^
 ||crm-strategy.com^
+||crm-wtu.ubi.com^
 ||crm.agency^
 ||crm.bizfly.vn^
 ||crm.casabaca.com^
@@ -30077,6 +30084,7 @@
 ||data.tradeville.eu^
 ||data.transaction.giftcards.com^
 ||data.transactional.williamsf1.com^
+||data.ubi.com^
 ||data.umfrage.blau.de^
 ||data.vdi-wissensforum.de^
 ||data.vinsolutions.com^
@@ -30117,6 +30125,7 @@
 ||datadog-service.mvfglobal.com^
 ||datadoghq.com^
 ||datadome.maisonsdumonde.com^
+||datadome.patreon.com^
 ||datadrivenpromotion.com^
 ||dataentryworkfromhomejobs.com^
 ||dataexpress.mystrikingly.com^
@@ -31653,6 +31662,7 @@
 ||directnavbt.com^
 ||directnessrhythmirony.com^
 ||directnic.com^
+||director.sn.eamobile.com^
 ||directormix.com^
 ||directory.romania-insider.com^
 ||directory.snapshot.toolbar.conduit-services.com^
@@ -33330,6 +33340,7 @@
 ||e.itgovernance.co.uk^
 ||e.kc-education.com^
 ||e.kde.cz^
+||e.kuaishou.com^
 ||e.legalstart.fr^
 ||e.mail-pg.hu^
 ||e.marketing.dpd.co.uk^
@@ -34166,6 +34177,7 @@
 ||ek8.voyage-prive.com^
 ||ekabemuugq.sarah-peterson.workers.dev^
 ||ekademiks.com^
+||ekg.riotgames.com^
 ||ekggp.rmsbeauty.com^
 ||ekhusi.com^
 ||ekibun.net^
@@ -34657,6 +34669,7 @@
 ||email.mailer.kw.com^
 ||email.mailgun.binary.com^
 ||email.mailgun.esignonline.net^
+||email.mailgun.patreon.com^
 ||email.man.com^
 ||email.marketing.webull.com^
 ||email.marylandlivecasino.com^
@@ -34664,6 +34677,9 @@
 ||email.medallion.co^
 ||email.message.noom.com^
 ||email.metgroupbenefits.com^
+||email.mg-d0.substack.com^
+||email.mg-d1.substack.com^
+||email.mg-tx1.substack.com^
 ||email.mg.appointment-plus.com^
 ||email.mg.axioshq.com^
 ||email.mg.cookingprofessionally.com^
@@ -34678,6 +34694,7 @@
 ||email.mg.tvc.mx^
 ||email.mg.upwork.com^
 ||email.mg.zipjobs.com^
+||email.mg1.substack.com^
 ||email.mg3.lensa.com^
 ||email.mgcp01.squarespace-mail.com^
 ||email.mgcp02.squarespace-mail.com^
@@ -35392,6 +35409,7 @@
 ||eomke.lodgecastiron.com^
 ||eonads.com^
 ||eos-token.org^
+||eotrx.substackcdn.com^
 ||eoveukrnme.info^
 ||eoweridus.com^
 ||eownouncillors.info^
@@ -38710,6 +38728,7 @@
 ||fp.coroflot.com^
 ||fp.corporatetravelmoney.com^
 ||fp.dior.com^
+||fp.eamobile.com^
 ||fp.fashionworld.co.uk^
 ||fp.heavybit.com^
 ||fp.jacamo.co.uk^
@@ -44663,6 +44682,7 @@
 ||grouse.yannev.es^
 ||grow.advisorgroup.com^
 ||grow.extu.com^
+||grow.gab.com^
 ||grow.hawthornegc.com^
 ||grow.national.biz^
 ||grow.naviscrm.com^
@@ -59391,6 +59411,7 @@
 ||marriot-vacations.com^
 ||marryclamour.com^
 ||mars.media^
+||mars.tnt-ea.com^
 ||marsads.com^
 ||marsbrother.com^
 ||marsello.com^
@@ -61157,6 +61178,7 @@
 ||metrics.lastminute.ch^
 ||metrics.latercera.com^
 ||metrics.latitudepay.com^
+||metrics.leagueoflegends.com^
 ||metrics.lhj.com^
 ||metrics.libertymutual.com^
 ||metrics.lorealparisusa.com^
@@ -86917,6 +86939,7 @@
 ||ping.staticmoly.me^
 ||ping.texastribune.org^
 ||ping.zohospotlight.com^
+||ping1.tnt-ea.com^
 ||pinger.com^
 ||pingmeter.com^
 ||pingo.staticmoly.me^
@@ -86960,6 +86983,7 @@
 ||pipeline.rd.nl^
 ||pipeofferear.com^
 ||piper.amocrm.ru^
+||pipes-prod-glutton.public.aws.demonware.net^
 ||pipeschannels.com^
 ||pipez.info^
 ||pipipub.com^
@@ -89172,6 +89196,7 @@
 ||prod-commonwealth.chaperone.lumindigitalhosting.com^
 ||prod-consumers.chaperone.lumindigitalhosting.com^
 ||prod-cstonefcu.chaperone.lumindigitalhosting.com^
+||prod-data-energon.infra-ext.activision.com^
 ||prod-dccuva.chaperone.lumindigitalhosting.com^
 ||prod-dcs-eventlog.decagames.com^
 ||prod-defaulting-subscriptiontool.gismart.xyz^
@@ -89256,6 +89281,7 @@
 ||product.cel-fi.com^
 ||product.cloud.travelport.com^
 ||product.directredirection.com^
+||product.sn.eamobile.com^
 ||production-tracking.riviu.co^
 ||productively.net^
 ||productivepear.com^
@@ -89473,6 +89499,7 @@
 ||promote.caixin.com^
 ||promote.pair.com^
 ||promote.pointburst.com^
+||promotion-partner.kuaishou.com^
 ||promotion.gomlab.com^
 ||promotion.lginnotek.com^
 ||promotion.partnercash.com^
@@ -101250,6 +101277,7 @@
 ||smetrics.tyson.com^
 ||smetrics.tysonfoodservice.com^
 ||smetrics.u-can.co.jp^
+||smetrics.ubi.com^
 ||smetrics.uhc.com^
 ||smetrics.umiloans.com.au^
 ||smetrics.undercovertourist.com^
@@ -101609,6 +101637,7 @@
 ||snoads.com^
 ||snoobi.com^
 ||snoobi.eu^
+||snoop.minecraft.net^
 ||snoopy-incident.com^
 ||snoopy-sklep.pl^
 ||snooztime.com^
@@ -102236,6 +102265,7 @@
 ||sp.lohud.com^
 ||sp.mansfieldnewsjournal.com^
 ||sp.marionstar.com^
+||sp.minds.com^
 ||sp.mongoso.com^
 ||sp.mycentraljersey.com^
 ||sp.naplesnews.com^
@@ -102459,6 +102489,7 @@
 ||spices.com.sg^
 ||spicy-effect.com^
 ||spider-site.yoyo.pl^
+||spider-tracker.xiaohongshu.com^
 ||spider.scottw.com^
 ||spider.storiesofchang.com^
 ||spider.ws^
@@ -106297,6 +106328,7 @@
 ||symphonyretailai.com^
 ||symphonytalent.com^
 ||symplr.de^
+||syn-dir.sn.eamobile.com^
 ||syn01.dsp.taggyad.jp^
 ||synacast.com^
 ||synad2.nuffnang.com.cn^
@@ -106418,6 +106450,7 @@
 ||sztvg5.ar500armor.com^
 ||szybkaupadlosc.pl^
 ||szybkiefakty.eu5.net^
+||t-ads.xiaohongshu.com^
 ||t-apil2.mythad.com^
 ||t-dsp.pinduoduo.com^
 ||t-e.flyme.cn^
@@ -111476,6 +111509,7 @@
 ||tracking.netsuite.com^
 ||tracking.newyorklifeinvestments.com^
 ||tracking.ng.janssenmedicalcloud.me^
+||tracking.nintendo-europe.com^
 ||tracking.noen.at^
 ||tracking.nokai.jp^
 ||tracking.norrteljetidning.se^
@@ -111642,6 +111676,7 @@
 ||tracking.umms.org^
 ||tracking.umwerk.com^
 ||tracking.univtec.com^
+||tracking.unrealengine.com^
 ||tracking.usage.app.conduit-services.com^
 ||tracking.utas.edu.au^
 ||tracking.vastgotabladet.se^
@@ -113162,6 +113197,7 @@
 ||u.cubeupload.com^
 ||u.fg8dgt.com^
 ||u.getgoose.com^
+||u.kuaishou.com^
 ||u.oppomobile.com^
 ||u.optorb.com^
 ||u.pkthop.com^
@@ -113251,6 +113287,7 @@
 ||uberupload.nocoshop.ru^
 ||uberupload.online^
 ||ubhur.rothys.com^
+||ubibar.ubi.com^
 ||ubimo.com^
 ||ubiquitousyard.com^
 ||ublocker-chrome.com^
@@ -114178,6 +114215,7 @@
 ||user-telemetry.gutools.co.uk^
 ||user.duokanbox.com^
 ||user.headlines.pw^
+||user.sn.eamobile.com^
 ||user.userguiding.com^
 ||userator.ru^
 ||usercollection.chinadaily.com.cn^
@@ -117895,6 +117933,7 @@
 ||wlmarketing.com^
 ||wlmo.football.cbssports.com^
 ||wlog.ifdo.co.kr^
+||wlog.kuaishou.com^
 ||wlog.tmon.co.kr^
 ||wlp3.aegon.es^
 ||wlpromo.info^

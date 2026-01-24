@@ -1,6 +1,6 @@
 # 
 # Title: B+O+G Only
-# Last modified: 2026-01-23T16:06:16.783Z
+# Last modified: 2026-01-24T03:56:21.490Z
 # 
 # Converted with Python
 # 
@@ -8783,6 +8783,7 @@
 0.0.0.0 ads.mininova.org
 0.0.0.0 ads.mircx.com
 0.0.0.0 ads.mixbg.net
+0.0.0.0 ads.mixcloud.com
 0.0.0.0 ads.mjoelkbar.net
 0.0.0.0 ads.mkd.mk
 0.0.0.0 ads.mladipodjetnik.si
@@ -12902,6 +12903,7 @@
 0.0.0.0 analytics-api.fourkites.com
 0.0.0.0 analytics-api.fresha.com
 0.0.0.0 analytics-api.gem.com
+0.0.0.0 analytics-api.gettr.com
 0.0.0.0 analytics-api.gooddog.com
 0.0.0.0 analytics-api.guildeducation.com
 0.0.0.0 analytics-api.home-assistant.io
@@ -13343,6 +13345,7 @@
 0.0.0.0 analytics.deutscher-apotheker-verlag.de
 0.0.0.0 analytics.dev.htmedia.in
 0.0.0.0 analytics.dev.popdust.com
+0.0.0.0 analytics.developer.riotgames.com
 0.0.0.0 analytics.devicebits.com
 0.0.0.0 analytics.digital-metric.net
 0.0.0.0 analytics.digitaldrang.de
@@ -13608,6 +13611,7 @@
 0.0.0.0 analytics.languagetoolplus.com
 0.0.0.0 analytics.laregione.ch
 0.0.0.0 analytics.lasegunda.ecn.cl
+0.0.0.0 analytics.lbry.com
 0.0.0.0 analytics.learnondemandsystems.com
 0.0.0.0 analytics.leavemanager.com
 0.0.0.0 analytics.ledevoir.com
@@ -21559,6 +21563,7 @@
 0.0.0.0 bugiplaysec.com
 0.0.0.0 bugleczmoidgxo.com
 0.0.0.0 buglife.com
+0.0.0.0 bugly.cros.wr.pvp.net
 0.0.0.0 bugly.weplayer.cc
 0.0.0.0 bugmenot.org
 0.0.0.0 bugreplay.com
@@ -28239,6 +28244,7 @@
 0.0.0.0 crash-reporting.yy.com
 0.0.0.0 crash-reports.neverware.com
 0.0.0.0 crash.data.v2.mgtv.com
+0.0.0.0 crash.xiaohongshu.com
 0.0.0.0 crashes.mo.wps.cn
 0.0.0.0 crasheye.cn
 0.0.0.0 crashlogs.woniu.com
@@ -28445,6 +28451,7 @@
 0.0.0.0 crm-cdn.peek-cloppenburg.com
 0.0.0.0 crm-eve.b2b.alibaba-inc.com
 0.0.0.0 crm-strategy.com
+0.0.0.0 crm-wtu.ubi.com
 0.0.0.0 crm.agency
 0.0.0.0 crm.bizfly.vn
 0.0.0.0 crm.casabaca.com
@@ -30092,6 +30099,7 @@
 0.0.0.0 data.tradeville.eu
 0.0.0.0 data.transaction.giftcards.com
 0.0.0.0 data.transactional.williamsf1.com
+0.0.0.0 data.ubi.com
 0.0.0.0 data.umfrage.blau.de
 0.0.0.0 data.vdi-wissensforum.de
 0.0.0.0 data.vinsolutions.com
@@ -30132,6 +30140,7 @@
 0.0.0.0 datadog-service.mvfglobal.com
 0.0.0.0 datadoghq.com
 0.0.0.0 datadome.maisonsdumonde.com
+0.0.0.0 datadome.patreon.com
 0.0.0.0 datadrivenpromotion.com
 0.0.0.0 dataentryworkfromhomejobs.com
 0.0.0.0 dataexpress.mystrikingly.com
@@ -31668,6 +31677,7 @@
 0.0.0.0 directnavbt.com
 0.0.0.0 directnessrhythmirony.com
 0.0.0.0 directnic.com
+0.0.0.0 director.sn.eamobile.com
 0.0.0.0 directormix.com
 0.0.0.0 directory.romania-insider.com
 0.0.0.0 directory.snapshot.toolbar.conduit-services.com
@@ -33345,6 +33355,7 @@
 0.0.0.0 e.itgovernance.co.uk
 0.0.0.0 e.kc-education.com
 0.0.0.0 e.kde.cz
+0.0.0.0 e.kuaishou.com
 0.0.0.0 e.legalstart.fr
 0.0.0.0 e.mail-pg.hu
 0.0.0.0 e.marketing.dpd.co.uk
@@ -34181,6 +34192,7 @@
 0.0.0.0 ek8.voyage-prive.com
 0.0.0.0 ekabemuugq.sarah-peterson.workers.dev
 0.0.0.0 ekademiks.com
+0.0.0.0 ekg.riotgames.com
 0.0.0.0 ekggp.rmsbeauty.com
 0.0.0.0 ekhusi.com
 0.0.0.0 ekibun.net
@@ -34672,6 +34684,7 @@
 0.0.0.0 email.mailer.kw.com
 0.0.0.0 email.mailgun.binary.com
 0.0.0.0 email.mailgun.esignonline.net
+0.0.0.0 email.mailgun.patreon.com
 0.0.0.0 email.man.com
 0.0.0.0 email.marketing.webull.com
 0.0.0.0 email.marylandlivecasino.com
@@ -34679,6 +34692,9 @@
 0.0.0.0 email.medallion.co
 0.0.0.0 email.message.noom.com
 0.0.0.0 email.metgroupbenefits.com
+0.0.0.0 email.mg-d0.substack.com
+0.0.0.0 email.mg-d1.substack.com
+0.0.0.0 email.mg-tx1.substack.com
 0.0.0.0 email.mg.appointment-plus.com
 0.0.0.0 email.mg.axioshq.com
 0.0.0.0 email.mg.cookingprofessionally.com
@@ -34693,6 +34709,7 @@
 0.0.0.0 email.mg.tvc.mx
 0.0.0.0 email.mg.upwork.com
 0.0.0.0 email.mg.zipjobs.com
+0.0.0.0 email.mg1.substack.com
 0.0.0.0 email.mg3.lensa.com
 0.0.0.0 email.mgcp01.squarespace-mail.com
 0.0.0.0 email.mgcp02.squarespace-mail.com
@@ -35407,6 +35424,7 @@
 0.0.0.0 eomke.lodgecastiron.com
 0.0.0.0 eonads.com
 0.0.0.0 eos-token.org
+0.0.0.0 eotrx.substackcdn.com
 0.0.0.0 eoveukrnme.info
 0.0.0.0 eoweridus.com
 0.0.0.0 eownouncillors.info
@@ -38725,6 +38743,7 @@
 0.0.0.0 fp.coroflot.com
 0.0.0.0 fp.corporatetravelmoney.com
 0.0.0.0 fp.dior.com
+0.0.0.0 fp.eamobile.com
 0.0.0.0 fp.fashionworld.co.uk
 0.0.0.0 fp.heavybit.com
 0.0.0.0 fp.jacamo.co.uk
@@ -44678,6 +44697,7 @@
 0.0.0.0 grouse.yannev.es
 0.0.0.0 grow.advisorgroup.com
 0.0.0.0 grow.extu.com
+0.0.0.0 grow.gab.com
 0.0.0.0 grow.hawthornegc.com
 0.0.0.0 grow.national.biz
 0.0.0.0 grow.naviscrm.com
@@ -59406,6 +59426,7 @@
 0.0.0.0 marriot-vacations.com
 0.0.0.0 marryclamour.com
 0.0.0.0 mars.media
+0.0.0.0 mars.tnt-ea.com
 0.0.0.0 marsads.com
 0.0.0.0 marsbrother.com
 0.0.0.0 marsello.com
@@ -61172,6 +61193,7 @@
 0.0.0.0 metrics.lastminute.ch
 0.0.0.0 metrics.latercera.com
 0.0.0.0 metrics.latitudepay.com
+0.0.0.0 metrics.leagueoflegends.com
 0.0.0.0 metrics.lhj.com
 0.0.0.0 metrics.libertymutual.com
 0.0.0.0 metrics.lorealparisusa.com
@@ -86932,6 +86954,7 @@
 0.0.0.0 ping.staticmoly.me
 0.0.0.0 ping.texastribune.org
 0.0.0.0 ping.zohospotlight.com
+0.0.0.0 ping1.tnt-ea.com
 0.0.0.0 pinger.com
 0.0.0.0 pingmeter.com
 0.0.0.0 pingo.staticmoly.me
@@ -86975,6 +86998,7 @@
 0.0.0.0 pipeline.rd.nl
 0.0.0.0 pipeofferear.com
 0.0.0.0 piper.amocrm.ru
+0.0.0.0 pipes-prod-glutton.public.aws.demonware.net
 0.0.0.0 pipeschannels.com
 0.0.0.0 pipez.info
 0.0.0.0 pipipub.com
@@ -89187,6 +89211,7 @@
 0.0.0.0 prod-commonwealth.chaperone.lumindigitalhosting.com
 0.0.0.0 prod-consumers.chaperone.lumindigitalhosting.com
 0.0.0.0 prod-cstonefcu.chaperone.lumindigitalhosting.com
+0.0.0.0 prod-data-energon.infra-ext.activision.com
 0.0.0.0 prod-dccuva.chaperone.lumindigitalhosting.com
 0.0.0.0 prod-dcs-eventlog.decagames.com
 0.0.0.0 prod-defaulting-subscriptiontool.gismart.xyz
@@ -89271,6 +89296,7 @@
 0.0.0.0 product.cel-fi.com
 0.0.0.0 product.cloud.travelport.com
 0.0.0.0 product.directredirection.com
+0.0.0.0 product.sn.eamobile.com
 0.0.0.0 production-tracking.riviu.co
 0.0.0.0 productively.net
 0.0.0.0 productivepear.com
@@ -89488,6 +89514,7 @@
 0.0.0.0 promote.caixin.com
 0.0.0.0 promote.pair.com
 0.0.0.0 promote.pointburst.com
+0.0.0.0 promotion-partner.kuaishou.com
 0.0.0.0 promotion.gomlab.com
 0.0.0.0 promotion.lginnotek.com
 0.0.0.0 promotion.partnercash.com
@@ -101265,6 +101292,7 @@
 0.0.0.0 smetrics.tyson.com
 0.0.0.0 smetrics.tysonfoodservice.com
 0.0.0.0 smetrics.u-can.co.jp
+0.0.0.0 smetrics.ubi.com
 0.0.0.0 smetrics.uhc.com
 0.0.0.0 smetrics.umiloans.com.au
 0.0.0.0 smetrics.undercovertourist.com
@@ -101624,6 +101652,7 @@
 0.0.0.0 snoads.com
 0.0.0.0 snoobi.com
 0.0.0.0 snoobi.eu
+0.0.0.0 snoop.minecraft.net
 0.0.0.0 snoopy-incident.com
 0.0.0.0 snoopy-sklep.pl
 0.0.0.0 snooztime.com
@@ -102251,6 +102280,7 @@
 0.0.0.0 sp.lohud.com
 0.0.0.0 sp.mansfieldnewsjournal.com
 0.0.0.0 sp.marionstar.com
+0.0.0.0 sp.minds.com
 0.0.0.0 sp.mongoso.com
 0.0.0.0 sp.mycentraljersey.com
 0.0.0.0 sp.naplesnews.com
@@ -102474,6 +102504,7 @@
 0.0.0.0 spices.com.sg
 0.0.0.0 spicy-effect.com
 0.0.0.0 spider-site.yoyo.pl
+0.0.0.0 spider-tracker.xiaohongshu.com
 0.0.0.0 spider.scottw.com
 0.0.0.0 spider.storiesofchang.com
 0.0.0.0 spider.ws
@@ -106312,6 +106343,7 @@
 0.0.0.0 symphonyretailai.com
 0.0.0.0 symphonytalent.com
 0.0.0.0 symplr.de
+0.0.0.0 syn-dir.sn.eamobile.com
 0.0.0.0 syn01.dsp.taggyad.jp
 0.0.0.0 synacast.com
 0.0.0.0 synad2.nuffnang.com.cn
@@ -106433,6 +106465,7 @@
 0.0.0.0 sztvg5.ar500armor.com
 0.0.0.0 szybkaupadlosc.pl
 0.0.0.0 szybkiefakty.eu5.net
+0.0.0.0 t-ads.xiaohongshu.com
 0.0.0.0 t-apil2.mythad.com
 0.0.0.0 t-dsp.pinduoduo.com
 0.0.0.0 t-e.flyme.cn
@@ -111491,6 +111524,7 @@
 0.0.0.0 tracking.netsuite.com
 0.0.0.0 tracking.newyorklifeinvestments.com
 0.0.0.0 tracking.ng.janssenmedicalcloud.me
+0.0.0.0 tracking.nintendo-europe.com
 0.0.0.0 tracking.noen.at
 0.0.0.0 tracking.nokai.jp
 0.0.0.0 tracking.norrteljetidning.se
@@ -111657,6 +111691,7 @@
 0.0.0.0 tracking.umms.org
 0.0.0.0 tracking.umwerk.com
 0.0.0.0 tracking.univtec.com
+0.0.0.0 tracking.unrealengine.com
 0.0.0.0 tracking.usage.app.conduit-services.com
 0.0.0.0 tracking.utas.edu.au
 0.0.0.0 tracking.vastgotabladet.se
@@ -113177,6 +113212,7 @@
 0.0.0.0 u.cubeupload.com
 0.0.0.0 u.fg8dgt.com
 0.0.0.0 u.getgoose.com
+0.0.0.0 u.kuaishou.com
 0.0.0.0 u.oppomobile.com
 0.0.0.0 u.optorb.com
 0.0.0.0 u.pkthop.com
@@ -113266,6 +113302,7 @@
 0.0.0.0 uberupload.nocoshop.ru
 0.0.0.0 uberupload.online
 0.0.0.0 ubhur.rothys.com
+0.0.0.0 ubibar.ubi.com
 0.0.0.0 ubimo.com
 0.0.0.0 ubiquitousyard.com
 0.0.0.0 ublocker-chrome.com
@@ -114193,6 +114230,7 @@
 0.0.0.0 user-telemetry.gutools.co.uk
 0.0.0.0 user.duokanbox.com
 0.0.0.0 user.headlines.pw
+0.0.0.0 user.sn.eamobile.com
 0.0.0.0 user.userguiding.com
 0.0.0.0 userator.ru
 0.0.0.0 usercollection.chinadaily.com.cn
@@ -117910,6 +117948,7 @@
 0.0.0.0 wlmarketing.com
 0.0.0.0 wlmo.football.cbssports.com
 0.0.0.0 wlog.ifdo.co.kr
+0.0.0.0 wlog.kuaishou.com
 0.0.0.0 wlog.tmon.co.kr
 0.0.0.0 wlp3.aegon.es
 0.0.0.0 wlpromo.info
