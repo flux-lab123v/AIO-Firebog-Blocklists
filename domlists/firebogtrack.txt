@@ -2,7 +2,7 @@
 # Title: The Tracking List
 # Version: Blue+Green
 # Homepage: https://github.com/KnightmareVIIVIIXC/AIO-Firebog-Blocklists/
-# Last modified: 2026-01-25T05:50:12.792Z
+# Last modified: 2026-01-25T15:37:12.049Z
 # 
 # Converted with Python
 # 
