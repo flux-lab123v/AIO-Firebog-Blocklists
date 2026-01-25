@@ -1,6 +1,6 @@
 !
 ! Title: Blocklist
-! Last modified: 2026-01-25T02:23:14.854Z
+! Last modified: 2026-01-25T05:49:29.377Z
 !
 ! Compiled by @adguard/hostlist-compiler v1.0.39
 !
@@ -10277,7 +10277,6 @@
 ||collector.ex.co^
 ||collector.fiverr.com^
 ||collector.getyourguide.com^
-||collector.github.com^
 ||collector.githubapp.com^
 ||collector.hippodromeonline.com^
 ||collector.mazeberry.com^
@@ -11054,7 +11053,6 @@
 ||coordinatedcub.com^
 ||cooster.ru^
 ||cooyxg.tennis-point.de^
-||copilot-telemetry.githubusercontent.com^
 ||copperchickens.com^
 ||copperegg.com^
 ||copperstills.net^
@@ -27504,6 +27502,7 @@
 ||magic.freetrade.io^
 ||magic.prism.gg^
 ||magicaljoin.com^
+||magicalpiano.com^
 ||magicminibox.com^
 ||magicpixel.io^
 ||magiq.com^
@@ -58006,6 +58005,7 @@
 ||vipwao.nutrimuscle.com^
 ||vipyou.bulkpowders.es^
 ||vira.ru^
+||viralfoodie.net^
 ||viralninjas.com^
 ||virgul.com^
 ||virool.com^

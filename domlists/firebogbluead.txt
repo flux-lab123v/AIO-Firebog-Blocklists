@@ -1,0 +1,7 @@
+# 
+# Title: Blocklist
+# Last modified: 2026-01-25T05:49:18.367Z
+# 
+# Converted with Python
+# 
+firebog.blue-ad.tld

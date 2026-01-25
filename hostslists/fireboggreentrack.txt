@@ -1,6 +1,6 @@
 # 
 # Title: Blocklist
-# Last modified: 2026-01-25T02:23:14.854Z
+# Last modified: 2026-01-25T05:49:29.377Z
 # 
 # Converted with Python
 # 
@@ -10292,7 +10292,6 @@
 0.0.0.0 collector.ex.co
 0.0.0.0 collector.fiverr.com
 0.0.0.0 collector.getyourguide.com
-0.0.0.0 collector.github.com
 0.0.0.0 collector.githubapp.com
 0.0.0.0 collector.hippodromeonline.com
 0.0.0.0 collector.mazeberry.com
@@ -11069,7 +11068,6 @@
 0.0.0.0 coordinatedcub.com
 0.0.0.0 cooster.ru
 0.0.0.0 cooyxg.tennis-point.de
-0.0.0.0 copilot-telemetry.githubusercontent.com
 0.0.0.0 copperchickens.com
 0.0.0.0 copperegg.com
 0.0.0.0 copperstills.net
@@ -27519,6 +27517,7 @@
 0.0.0.0 magic.freetrade.io
 0.0.0.0 magic.prism.gg
 0.0.0.0 magicaljoin.com
+0.0.0.0 magicalpiano.com
 0.0.0.0 magicminibox.com
 0.0.0.0 magicpixel.io
 0.0.0.0 magiq.com
@@ -58021,6 +58020,7 @@
 0.0.0.0 vipwao.nutrimuscle.com
 0.0.0.0 vipyou.bulkpowders.es
 0.0.0.0 vira.ru
+0.0.0.0 viralfoodie.net
 0.0.0.0 viralninjas.com
 0.0.0.0 virgul.com
 0.0.0.0 virool.com
