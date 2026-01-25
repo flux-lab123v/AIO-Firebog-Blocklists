@@ -2,7 +2,7 @@
 # Title: The Advertising-Malicious List
 # Version: Green
 # Homepage: https://github.com/KnightmareVIIVIIXC/AIO-Firebog-Blocklists/
-# Last modified: 2026-01-24T15:31:25.775Z
+# Last modified: 2026-01-25T02:23:37.543Z
 # 
 # Converted with Python
 # 

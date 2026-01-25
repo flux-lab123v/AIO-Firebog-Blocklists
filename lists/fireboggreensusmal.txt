@@ -2,7 +2,7 @@
 ! Title: The Suspicious-Malicious List
 ! Version: Green
 ! Homepage: https://github.com/KnightmareVIIVIIXC/AIO-Firebog-Blocklists/
-! Last modified: 2026-01-24T15:31:20.229Z
+! Last modified: 2026-01-25T02:23:31.988Z
 !
 ! Compiled by @adguard/hostlist-compiler v1.0.39
 !

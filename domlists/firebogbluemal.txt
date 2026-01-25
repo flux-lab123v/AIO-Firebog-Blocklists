@@ -1,7 +1,6 @@
 # 
-# Title: Malicious
-# Version: Blue
-# Last modified: 2026-01-24T15:31:10.080Z
+# Title: Blocklist
+# Last modified: 2026-01-25T02:23:11.441Z
 # 
 # Converted with Python
 # 

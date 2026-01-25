@@ -1,7 +1,6 @@
 !
-! Title: Malicious
-! Version: Green
-! Last modified: 2026-01-24T15:31:15.291Z
+! Title: Blocklist
+! Last modified: 2026-01-25T02:23:16.786Z
 !
 ! Compiled by @adguard/hostlist-compiler v1.0.39
 !

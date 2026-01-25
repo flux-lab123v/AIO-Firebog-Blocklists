@@ -2,7 +2,7 @@
 # Title: The AIO List
 # Version: Green
 # Homepage: https://github.com/KnightmareVIIVIIXC/AIO-Firebog-Blocklists/
-# Last modified: 2026-01-24T15:33:25.556Z
+# Last modified: 2026-01-25T02:24:21.236Z
 # 
 # Converted with Python
 # 

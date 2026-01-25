@@ -1,7 +1,6 @@
 !
-! Title: Tracking
-! Version: Green
-! Last modified: 2026-01-24T15:31:13.377Z
+! Title: Blocklist
+! Last modified: 2026-01-25T02:23:14.854Z
 !
 ! Compiled by @adguard/hostlist-compiler v1.0.39
 !
