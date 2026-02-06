@@ -1,7 +1,7 @@
 ## ⛔ The All-In-One Firebog Blocklists ⛔
 
-> [!NOTE]  
-> A categorized list of all upstream blocklist sources is available in
+> [!IMPORTANT]  
+> **Upstream Sources:**
 > [`SOURCES.md`](./SOURCES.md)
 
 | Option | Syntax |
